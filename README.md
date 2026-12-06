@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0128-longest-consecutive-sequence) |
 | [0135-candy](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0162-find-peak-element) |
@@ -392,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0143-reorder-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0232-implement-queue-using-stacks](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0316-remove-duplicate-letters) |
@@ -500,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0204-count-primes) |
