@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0118-pascals-triangle](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0118-pascals-triangle) |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0232-implement-queue-using-stacks](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0232-implement-queue-using-stacks) |
@@ -631,6 +633,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0084-largest-rectangle-in-histogram) |
 | [0316-remove-duplicate-letters](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0316-remove-duplicate-letters) |
 | [0739-daily-temperatures](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0739-daily-temperatures) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -747,4 +750,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
