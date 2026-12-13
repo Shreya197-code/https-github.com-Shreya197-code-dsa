@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0018-4sum) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0008-string-to-integer-atoi) |
 | [0012-integer-to-roman](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0012-integer-to-roman) |
@@ -452,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0005-longest-palindromic-substring) |
 | [0045-jump-game-ii](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0055-jump-game) |
@@ -776,4 +779,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0918-maximum-sum-circular-subarray) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
