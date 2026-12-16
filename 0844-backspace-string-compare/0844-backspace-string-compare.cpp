@@ -1,29 +1,18 @@
 class Solution {
 public:
+string build(string str){
+    string result="";
+    for(char c:str){
+        if(c!='#'){
+            result.push_back(c);
+        }
+        else if(!result.empty()){
+            result.pop_back();
+        }
+    }
+    return result;
+}
     bool backspaceCompare(string s, string t) {
-        string s1;
-        string t1;
-       for(char c:s){
-        if(c=='#'){
-            if(!s1.empty()){
-                s1.pop_back();
-            }
-        }
-        else{
-            s1.push_back(c);
-        }
-       }
-           for(char c:t){
-        if(c=='#'){
-            if(!t1.empty()){
-                t1.pop_back();
-            }
-        }
-         else{
-            t1.push_back(c);
-        }
-       }
-       return(s1==t1);
-        
+         return build(s)==build(t);
     }
 };
