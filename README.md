@@ -343,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0210-course-schedule-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0672-bulb-switcher-ii) |
 | [0785-is-graph-bipartite](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0802-find-eventual-safe-states) |
 | [1254-number-of-closed-islands](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/1254-number-of-closed-islands) |
@@ -358,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0210-course-schedule-ii) |
+| [0672-bulb-switcher-ii](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0672-bulb-switcher-ii) |
 | [0785-is-graph-bipartite](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0785-is-graph-bipartite) |
 | [0802-find-eventual-safe-states](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0802-find-eventual-safe-states) |
 | [1254-number-of-closed-islands](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/1254-number-of-closed-islands) |
@@ -423,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0287-find-the-duplicate-number) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0645-set-mismatch](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0672-bulb-switcher-ii) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Trie
@@ -572,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0672-bulb-switcher-ii) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/1513-number-of-substrings-with-only-1s) |
