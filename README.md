@@ -427,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0287-find-the-duplicate-number) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [0464-can-i-win](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0464-can-i-win) |
 | [0645-set-mismatch](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0645-set-mismatch) |
 | [0672-bulb-switcher-ii](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0672-bulb-switcher-ii) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/3534-path-existence-queries-in-a-graph-ii) |
@@ -501,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0264-ugly-number-ii) |
 | [0410-split-array-largest-sum](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0435-non-overlapping-intervals) |
+| [0464-can-i-win](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0464-can-i-win) |
 | [0509-fibonacci-number](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0647-palindromic-substrings) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0918-maximum-sum-circular-subarray) |
@@ -576,6 +578,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0319-bulb-switcher) |
+| [0464-can-i-win](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0464-can-i-win) |
 | [0507-perfect-number](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0672-bulb-switcher-ii) |
@@ -734,6 +737,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0070-climbing-stairs) |
+| [0464-can-i-win](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0464-can-i-win) |
 | [0509-fibonacci-number](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0509-fibonacci-number) |
 ## Euclidean Algorithm
 |  |
@@ -841,4 +845,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0319-bulb-switcher) |
+## Game Theory
+|  |
+| ------- |
+| [0464-can-i-win](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0464-can-i-win) |
+## Bitmask
+|  |
+| ------- |
+| [0464-can-i-win](https://github.com/Shreya197-code/https-github.com-Shreya197-code-dsa/tree/master/0464-can-i-win) |
 <!---LeetCode Topics End-->
