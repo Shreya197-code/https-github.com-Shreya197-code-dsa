@@ -1,21 +1,26 @@
 class Solution {
 public:
-bool isvowel(char c){
-    return c=='a'||c=='e'||c=='i'||c=='o'||c=='u';
-}
     int maxVowels(string s, int k) {
-        int count=0;
-        for(int i=0;i<k;i++){
-            if(isvowel(s[i])){
-                count++;
+        int low=0;
+        int high=k-1;
+        int sum=0;
+        for(int i=low;i<=high;i++){
+            if(s[i]=='a'||s[i]=='e'||s[i]=='i'||s[i]=='o'||s[i]=='u'){
+                sum++;
             }
         }
-        int maxi=count;
-        for(int i=k;i<s.size();i++){
-           if(isvowel(s[i-k]))  count--;
-           if(isvowel(s[i])) count++;
-           maxi=max(count,maxi);
+        int maxsum=sum;
+        int n=s.size();
+        while(high<n){
+            maxsum=max(maxsum,sum);
+            low++;
+            high++;
+            if(high==n)break;
+            if(s[low-1]=='a'||s[low-1]=='e'||s[low-1]=='i'||s[low-1]=='o'||s[low-1]=='u')
+            sum--;
+            if(s[high]=='a'||s[high]=='e'||s[high]=='i'||s[high]=='o'||s[high]=='u')
+            sum++;
         }
-        return maxi;
+        return maxsum;
     }
 };
