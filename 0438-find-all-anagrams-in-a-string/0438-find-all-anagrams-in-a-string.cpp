@@ -7,10 +7,11 @@ public:
         vector<int> window(26, 0); 
         for(int i=0;i<p.size();i++){
             freq[p[i]-'a']++;
-        }
-        for(int i=0;i<p.size();i++){
             window[s[i]-'a']++;
         }
+        // for(int i=0;i<p.size();i++){
+        //     window[s[i]-'a']++;
+        // }
        vector<int>ans;
       if(freq==window){
         ans.push_back(0);
