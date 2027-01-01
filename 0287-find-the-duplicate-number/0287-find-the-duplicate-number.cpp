@@ -9,7 +9,7 @@ public:
     fast=nums[fast];
     if(slow==fast){
         slow=nums[0];
-        while(fast!=slow){
+        while(slow!=fast){
             slow=nums[slow];
             fast=nums[fast];
         }
